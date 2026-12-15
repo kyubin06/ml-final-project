@@ -20,7 +20,7 @@
 ## 실행 방법 (Google Colab 기준)
 
 1. [여기를 눌러 Colab에서 노트북 열기](https://colab.research.google.com/github/kyubin06/ml-final-project/blob/main/25012342_%EC%B5%9C%EA%B7%9C%EB%B9%88_%EA%B8%B0%EA%B3%84%ED%95%99%EC%8A%B5%EC%8B%A4%EC%8A%B5_%EA%B8%B0%EB%A7%90_%EA%B0%9C%EB%B3%84_%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8.ipynb)
-   (또는 Colab에서 `파일 → 노트북 업로 → GitHub` 탭에 `https://github.com/kyubin06/ml-final-project` 입력)
+   (또는 Colab에서 `파일 → 노트북 업로드 → GitHub` 탭에 `https://github.com/kyubin06/ml-final-project` 입력)
 2. 메뉴에서 `런타임 → 모두 실행`을 누릅니다.
    - "경고: 이 노트북은 Google에서 작성하지 않았습니다" 창이 뜨면 **무시하고 계속하기**를 누릅니다.
 3. 첫 번째 코드 셀이 이 저장소를 자동으로 내려받고(`git clone`) 저장소 폴더로 이동하므로 **데이터를 따로 업로드할 필요가 없습니다.**
