@@ -3,7 +3,7 @@
 25012342_최규빈_기계학습실습 기말 개별 프로젝트
 
 케플러 우주망원경이 찾은 외계행성 후보(KOI) 중 **진짜 행성(CONFIRMED)과 가짜 신호(FALSE POSITIVE)를 구분하는 이진 분류 모델**을 만들고
-아직 판정되지 않은 후보(CANDIDATE)에 점수를 매겨 **추가 관측 우선순위(진짜일 가능성 TOP 10)**를 제안합니다.
+아직 판정되지 않은 후보(CANDIDATE)에 점수를 매겨 추가 관측 우선순위(진짜일 가능성 TOP 10)를 제안합니다.
 
 - 데이터: NASA Exoplanet Archive, Kepler Objects of Interest (cumulative) 표
 
